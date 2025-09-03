@@ -1,0 +1,14 @@
+C:\programering\program.loop\loopar\bin\Debug\net9.0\loopar.exe
+C:\programering\program.loop\loopar\bin\Debug\net9.0\loopar.deps.json
+C:\programering\program.loop\loopar\bin\Debug\net9.0\loopar.runtimeconfig.json
+C:\programering\program.loop\loopar\bin\Debug\net9.0\loopar.dll
+C:\programering\program.loop\loopar\bin\Debug\net9.0\loopar.pdb
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.GeneratedMSBuildEditorConfig.editorconfig
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.AssemblyInfoInputs.cache
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.AssemblyInfo.cs
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.csproj.CoreCompileInputs.cache
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.dll
+C:\programering\program.loop\loopar\obj\Debug\net9.0\refint\loopar.dll
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.pdb
+C:\programering\program.loop\loopar\obj\Debug\net9.0\loopar.genruntimeconfig.cache
+C:\programering\program.loop\loopar\obj\Debug\net9.0\ref\loopar.dll
